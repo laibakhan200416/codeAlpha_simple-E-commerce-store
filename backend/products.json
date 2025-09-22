@@ -1,0 +1,27 @@
+[
+    {
+      "id": 1,
+      "title": "Green Jacket",
+      "price": 49.99,
+      "image": "https://tse1.mm.bing.net/th/id/OIP.4wxB7r9TE-1mzRcXcGzNgwAAAA?pid=Api&P=0&h=220",
+      "short": "Stylish green jacket",
+      "description": "Warm, comfy green jacket made from cotton blend. Available in S, M, L."
+    },
+    {
+      "id": 2,
+      "title": "Elegant Watch",
+      "price": 89.5,
+      "image": "https://tse2.mm.bing.net/th/id/OIP._E8KX1fxrIhH5a4Yl_6vngHaDt?pid=Api&P=0&h=220",
+      "short": "Minimal steel watch",
+      "description": "Water-resistant watch with leather strap."
+    },
+    {
+      "id": 3,
+      "title": "Sneakers",
+      "price": 69.0,
+      "image": "https://tse2.mm.bing.net/th/id/OIP.G0NXQY47b1B7mS4DgPrFGwHaHa?pid=Api&P=0&h=220",
+      "short": "Sporty sneakers",
+      "description": "Lightweight sneakers for daily wear."
+    }
+  ]
+  

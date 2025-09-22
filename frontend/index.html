@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laiba's Store</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Header/Navbar -->
+  <header id="home">
+    <nav class="navbar">
+      <div class="logo">Laiba's Store</div>
+      <div class="menu-toggle">&#9776;</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#cart">Cart (<span id="cart-count">0</span>)</a></li>
+        <li><a href="#login">Login</a></li>
+        <li><a href="#signup">Signup</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <h1>Welcome to Laiba's Stylish Store</h1>
+      <p>Discover the best fashion items at amazing prices</p>
+      <a href="#products" class="btn">Shop Now</a>
+    </div>
+  </header>
+
+  <!-- Products Section -->
+  <section id="products">
+    <h2>Our Products</h2>
+    <div id="product-list" class="product-container">
+      <!-- Products load from app.js -->
+    </div>
+  </section>
+
+  <!-- Cart Section -->
+  <section id="cart">
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <button id="checkout-btn" class="btn">Checkout</button>
+  </section>
+
+  <!-- Checkout Section -->
+  <section id="checkout" class="hidden">
+    <h2>Checkout</h2>
+    <form id="checkout-form">
+      <input type="text" placeholder="Full Name" required>
+      <input type="text" placeholder="Street Address" required>
+      <input type="text" placeholder="City" required>
+      <input type="text" placeholder="Postal Code" required>
+      <input type="tel" placeholder="Phone Number" required>
+      <button type="submit" class="btn">Place Order</button>
+    </form>
+  </section>
+
+  <!-- Login Section -->
+  <section id="login">
+    <h2>Login</h2>
+    <form>
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button class="btn">Login</button>
+    </form>
+  </section>
+
+  <!-- Signup Section -->
+  <section id="signup">
+    <h2>Signup</h2>
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button class="btn">Signup</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Laiba's Store. All Rights Reserved.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
